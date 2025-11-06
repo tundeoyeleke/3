@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>3-Card Product Gallery — Light / Dark Theme</title>
+    <link rel="stylesheet" href="index.css" />
+  </head>
+  <body>
+    <div class="app">
+      <header>
+        <h1>Featured products</h1>
+        <div class="controls">
+          <div
+            id="themeToggle"
+            class="toggle"
+            role="button"
+            aria-pressed="false"
+            tabindex="0"
+            title="Toggle theme"
+          >
+            <svg
+              id="icon"
+              width="20"
+              height="20"
+              viewBox="0 0 24 24"
+              fill="none"
+              aria-hidden="true"
+            >
+              <path
+                d="M21 12.79A9 9 0 1111.21 3 7 7 0 0021 12.79z"
+                fill="currentColor"
+              ></path>
+            </svg>
+          </div>
+        </div>
+      </header>
+
+      <main class="grid" id="gallery" aria-live="polite">
+        <article class="card" data-delay="1" data-product-id="p1">
+          <div class="badge">Best seller</div>
+          <div class="media" aria-hidden="true">
+            <img
+              src="https://images.unsplash.com/photo-1542291026-7eec264c27ff?q=80&w=1200&auto=format&fit=crop&ixlib=rb-4.0.3&s=6c3f1a2ad4f0d6d8b9a2d4b6f3a4f9c2"
+              alt="Stylish wireless headphones"
+            />
+          </div>
+          <h2 class="title">Acousto Pro Headphones</h2>
+          <p class="desc">
+            Immersive sound, 30h battery life &amp; comfy memory-foam cups.
+          </p>
+          <div class="price-row">
+            <div class="price">$129</div>
+            <button class="buy">Add to cart</button>
+          </div>
+        </article>
+
+        <article class="card" data-delay="2" data-product-id="p2">
+          <div class="media" aria-hidden="true">
+            <img
+              src="https://images.unsplash.com/photo-1541532713592-79a0317b6b77?q=80&w=1200&auto=format&fit=crop&ixlib=rb-4.0.3&s=3b2d5f3b9c1a7f5d6a2b1c9a0e4b8f1d"
+              alt="Smart fitness watch"
+            />
+          </div>
+          <h2 class="title">PulseFit Smartwatch</h2>
+          <p class="desc">
+            Heart-rate, sleep tracking &amp; adaptive coaching — water
+            resistant.
+          </p>
+          <div class="price-row">
+            <div class="price">$89</div>
+            <button class="buy">Add to cart</button>
+          </div>
+        </article>
+
+        <article class="card" data-delay="3" data-product-id="p3">
+          <div class="media" aria-hidden="true">
+            <img
+              src="https://images.unsplash.com/photo-1512496015851-a90fb38ba796?q=80&w=1200&auto=format&fit=crop&ixlib=rb-4.0.3&s=9b8d7f2e6a5d4c3b2a1e7f6c5b4a3d2e"
+              alt="Reusable water bottle and accessories"
+            />
+          </div>
+          <h2 class="title">EverSip Vacuum Bottle</h2>
+          <p class="desc">
+            12-hour hot / 24-hour cold; stainless steel, leak-proof cap.
+          </p>
+          <div class="price-row">
+            <div class="price">$34</div>
+            <button class="buy">Add to cart</button>
+          </div>
+        </article>
+      </main>
+    </div>
+
+    <script src="index.js"></script>
+  </body>
+</html>
